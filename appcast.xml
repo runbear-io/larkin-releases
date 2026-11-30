@@ -3,6 +3,14 @@
 <channel>
 <title>Larkin</title>
 <item>
+<title>Larkin 0.1.72</title>
+<pubDate>Mon, 30 Nov 2026 18:58:11 GMT</pubDate>
+<sparkle:version>125</sparkle:version>
+<sparkle:shortVersionString>0.1.72</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/runbear-io/larkin-releases/releases/download/v0.1.72/Larkin-0.1.72.zip" length="15082088" type="application/octet-stream" sparkle:edSignature="DyrAGC4xitYZQ0OYZGM2oWynmBQgIVXNlyDgaNAxRzkN2yOfTKnEbQI8x+BPCVZH4p00M2UYvqaWL/8ufTjWDg=="/>
+</item>
+<item>
 <title>Larkin 0.1.71</title>
 <pubDate>Sun, 29 Nov 2026 15:10:31 GMT</pubDate>
 <sparkle:version>124</sparkle:version>
