@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
 <channel>
-<title>Larkin</title>
+<title>Pard</title>
+<item>
+<title>Pard 0.1.76</title>
+<pubDate>Thu, 03 Dec 2026 14:57:33 GMT</pubDate>
+<sparkle:version>129</sparkle:version>
+<sparkle:shortVersionString>0.1.76</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/runbear-io/larkin-releases/releases/download/v0.1.76/Pard-0.1.76.zip" length="16384481" type="application/octet-stream" sparkle:edSignature="+IBXdmeOynL2YtwCLtK0DID+z5HypY2SeJp3cfFhEMVNGdH93wIl+IRDTs1rLk+CDSz3pZGuTEmCySuNMY3rBg=="/>
+</item>
 <item>
 <title>Larkin 0.1.75</title>
 <pubDate>Wed, 02 Dec 2026 08:47:21 GMT</pubDate>
