@@ -3,6 +3,14 @@
 <channel>
 <title>Pard</title>
 <item>
+<title>Pard 0.1.86</title>
+<pubDate>Tue, 15 Dec 2026 03:54:12 GMT</pubDate>
+<sparkle:version>139</sparkle:version>
+<sparkle:shortVersionString>0.1.86</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+<enclosure url="https://github.com/runbear-io/larkin-releases/releases/download/v0.1.86/Pard-0.1.86.zip" length="18979728" type="application/octet-stream" sparkle:edSignature="QfRYPUJ5G2wd5P+xxb+TxbT+EQLKof0DytTd75QDJPiPiLi41+UqoZogSByetEiE/SnyyYYDoJsIc0FOwBVeBw=="/>
+</item>
+<item>
 <title>Pard 0.1.85</title>
 <pubDate>Mon, 14 Dec 2026 12:08:03 GMT</pubDate>
 <sparkle:version>138</sparkle:version>
